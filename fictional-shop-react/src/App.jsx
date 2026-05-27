@@ -1,15 +1,18 @@
 //still have tons to work on this lol
+
 import './App.css'
 import React, { useState } from 'react';
+import Sell from './Sell.jsx'
 
 function Navbar(){
-  //fix
   return(
     <nav id="nav">
       <h1>Fictional Shop</h1>
       <input placeholder="Search 🔍"></input>
       {/* make an onclick that takes the user to another page withing the react website */}
-      <img Link to="/Profile.jsx" src="https://thumbs.dreamstime.com/b/default-avatar-profile-icon-vector-social-media-user-portrait-176256935.jpg" />
+      {/* Ok the whole react router thing is something for later not right now */}
+      <img src="https://thumbs.dreamstime.com/b/default-avatar-profile-icon-vector-social-media-user-portrait-176256935.jpg" />
+       {/* <button>test</button> */}
     </nav>
   );
 }
@@ -18,13 +21,30 @@ function Banner(){
     <div id="banner"></div>
   );
 }
+function Footer(){
+  return(
+    <footer id="footer">
+      <h1>@Fictional Shop</h1>
+      <p>placeholder</p>
+      <p>placeholder</p>
+      <p>placeholder</p>
+      <p>placeholder</p>
+    </footer>
+  );
+}
 
-export default function Website(){
+function Home(){
   return(
     <>
-      <Navbar />
-      <Banner />
-      <h1 style={{textAlign:'center',fontSize:'60px',fontFamily:'arial'}}>Shop</h1>
+        <Navbar />
+        <Banner />
+        <h1 style={{textAlign:'center',fontSize:'60px',fontFamily:'arial'}}>Sell</h1>
+        <Sell />
+        {/* put the selling thing over here later */}
+        <h1 style={{textAlign:'center',fontSize:'60px',fontFamily:'arial'}}>Shop</h1>
+        <Footer />
     </>
   );
 }
+
+export default Home;
