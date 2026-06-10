@@ -70,7 +70,7 @@ body{
 #sellBox{
     /* border:1px solid black; */
     width:100%;
-    height:1000px;
+    height: 850px;
     display:flex;
     justify-content: center;
     align-items: center;
@@ -83,6 +83,7 @@ body{
     border:5px solid black;
     border-radius: 70px;
     flex-shrink: 0;
+    box-shadow: 10px 10px 15px rgba(0, 0, 0, 0.661);
 }
 #sell h1{
     text-align: center;
@@ -105,29 +106,56 @@ body{
     justify-content: space-evenly;
     height:400px;
     width:700px;
-    border:1px solid black;
+    border:2px solid black;
     padding:10px;
     margin :0 auto;
 }
 #nameApply{
     font-size: 30px;
+    border:4px solid black;
+    color:black;
+    border-radius:7px;
 }
 #descApply{
     font-size: 20px;
     height:100px;
+    width:98.5%;
+    border:4px solid black;   
+    color:black;
+    border-radius:7px;
 }
 #imgApply{
     font-size: 20px;
 }
 #moneyApply{
-    width:50px;
-    height:20px;
+    width:65px;
+    height:30px;
+    font-size: 20px;
+    color:rgb(4, 137, 4);
+    border:4px solid black;
+    border-radius:7px;
 }
 #imgUploadSection{
     display:flex;
-    justify-content: center;
+    justify-content: flex-start;
     align-items: center;
 }
 #imgUploadSection h3{
     margin-right:10px;
+}
+#sumbitThing{
+    margin-right:auto;
+    margin-left:auto;
+    width:150px;
+    height:35px;
+    font-size: 20px;
+    border-radius: 5px;
+    background-color: rgb(161, 39, 161);
+    color:white;
+    border:none;
+}
+#sumbitThing:hover{
+    transition: 0.5s;
+    opacity: 0.5;
+    cursor:pointer;
 }
