@@ -3,6 +3,7 @@
 import './App.css'
 import React, { useState } from 'react';
 import Sell from './Sell.jsx'
+import Item from './Item.jsx'
 
 function Navbar(){
   return(
@@ -42,6 +43,13 @@ function Home(){
         <Sell />
         {/* put the selling thing over here later */}
         <h1 style={{textAlign:'center',fontSize:'60px',fontFamily:'arial'}}>Shop</h1>
+        <div id="shopSection">
+          <Item name="test" image="https://bigrat.monster/media/bigrat.jpg" cost="1" desc="testing" amount={0}/>
+          <Item name="test" image="https://bigrat.monster/media/bigrat.jpg" cost="1" desc="testing" amount={0}/>
+          <Item name="test" image="https://bigrat.monster/media/bigrat.jpg" cost="1" desc="testing" amount={0}/>
+          <Item name="test" image="https://bigrat.monster/media/bigrat.jpg" cost="1" desc="testing" amount={0}/>
+          <Item name="test" image="https://bigrat.monster/media/bigrat.jpg" cost="1" desc="testing" amount={0}/>
+        </div>
         <Footer />
     </>
   );

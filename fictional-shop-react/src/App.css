@@ -41,7 +41,7 @@ body{
 #banner{
     padding:0;
     margin:0;
-    border:1px solid black;
+    border-bottom:10px solid black;
     height:1100px;
     width:100%;
     background: url("https://t3.ftcdn.net/jpg/05/07/79/68/360_F_507796894_EOZLVAOOuX2NvPqz9coFvofHhw5SFlRW.jpg");
@@ -158,4 +158,40 @@ body{
     transition: 0.5s;
     opacity: 0.5;
     cursor:pointer;
+}
+.item{
+    border:5px solid black;
+    height:525px;
+    width:525px;
+    padding:10px;
+    display:flex;
+    flex-direction: column;
+    margin: 100px;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 4px;
+    box-shadow:7px 7px 20px rgba(0, 0, 0, 0.661) ;
+}
+.item img{
+    height:350px;
+    width:400px;
+}
+.item button{
+    height:40px;
+    width:100px;
+}
+.item button{
+    border-radius: 7px;
+    background-color: rgb(0, 187, 255);
+    color:white;
+    font-size: 18px;
+}
+.item button:hover{
+    opacity: 0.8;
+}
+#shopSection{
+    display:grid;
+    box-sizing: border-box;
+    grid-template-columns: auto auto;
+    align-items: stretch;
 }
